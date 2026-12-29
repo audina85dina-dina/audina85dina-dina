@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Audina 👋
 
-<!--
-**audina85dina-dina/audina85dina-dina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics student at ITSK RS dr. Soepraoen Malang (GPA 3.87), based in Malang, Indonesia.
 
-Here are some ideas to get you started:
+I focus on **IT support**, **analysis**, and **technical documentation**, and I enjoy learning about data and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- System analysis and project documentation (System Analyst, BIGMO)
+- Mobile front-end with Flutter (ME-Minimalism, team project)
+- Data mining and basic machine learning (Datascape 2026, Top 26)
+
+## Skills
+Python (basic) · SQL (basic) · Excel · Flutter (basic) · Figma · Canva · Git
+
+## Currently learning
+Machine learning, SQL, and the Go language (basics)
+
+## Team projects
+- [ME-Minimalism](https://github.com/Oscurend-1205/ME-e-commerce): e-commerce app, my role: Mobile Front End
+- BIGMO: client web app, my role: System Analyst and report writer
+
+📫 Email: (same as on CV)
